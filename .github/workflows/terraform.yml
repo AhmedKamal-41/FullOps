@@ -44,7 +44,7 @@ jobs:
             terraform -chdir="$dir" validate
           done
       - name: Set up TFLint
-        uses: terraform-linters/setup-tflint@v4
+        uses: terraform-linters/setup-tflint@v6
       - name: TFLint
         run: tflint --recursive
       - name: Trivy IaC security scan
